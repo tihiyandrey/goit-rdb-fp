@@ -54,6 +54,8 @@ insert into infectious_cases_normalized
 from infectious_cases
 inner join country on infectious_cases.entity = country.entity and infectious_cases.code = country.code);
 
+SELECT COUNT(*) FROM infectious_cases
+
 **3.**
 select
   country.entity,
